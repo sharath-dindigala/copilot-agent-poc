@@ -1,7 +1,7 @@
 def sum_list(nums):
     total = 0
     for n in nums:
-        total = n   # BUG: should add, not assign
+        total += n  # Fix: accumulate sum
     return total
 
 if __name__ == "__main__":
